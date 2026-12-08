@@ -1,0 +1,49 @@
+body{
+   background-color: whitesmoke;
+   color:"f8fafc";
+   font-family:"segeo UI",Arial,sans-serif;
+   line-height:1,6;
+}
+.carte{
+   max-width: 720px;
+   margin: 0 auto;
+padding: 32px;
+blackground-color:#1e293b;
+border-radius: 16px;
+box-shadow: 0 12px rgba(0,0,0, 0,35);
+}
+h1{
+    text-align: center;
+    color:#38bdf8;
+ }
+ h2{
+    Text-align:center;
+    color:#010308;
+ }
+      h3,h4{text-align:center;
+         color:black
+      }
+      p,ol{
+         margin-top: 0;
+         margin-bottom: 14px;
+         color:black
+      }
+      ol{
+         padding-left: 22px;
+      }
+      li{
+         margin-bottom: 6px ;
+      }
+     img{
+      width:200px;
+    }
+    /*Image reponsives et centrées*/
+    img{
+      display: block;
+      max-width: 100%;
+      width: 200px
+      height: auto;
+      margin: 16px auto;
+      border-radius: 8px;
+    }
+    
