@@ -1,0 +1,9 @@
+Mini-questionnaire de compréhension - Reponses
+
+1. Le dossier de travail (working directory) est ou l'on modifie les fichiers librement. La zone de preparation (staging, creee par git add) est une zone tampon qui contient les modifications choisies pour le prochain commit. L'historique (git commit) enregistre definitivement les changements valides dans le depot, avec un message.
+
+2. Avant un git add, git status montre quels fichiers sont modifies ou nouveaux et non encore prepares. Apres un git add, il montre que ces fichiers ont bien ete ajoutes a la zone de preparation (en vert), donc qu'ils seront inclus dans le prochain commit.
+
+3. Le message apres -m decrit le contenu et la raison du commit. Un message clair permet de retrouver rapidement dans l'historique pourquoi une modification a ete faite, de comprendre l'evolution du projet et de faciliter le travail en equipe.
+
+4. Git est un logiciel de gestion de versions qui fonctionne en local sur sa machine. GitHub est un service en ligne (plateforme web) qui heberge des depots Git et permet le partage, la collaboration et la sauvegarde a distance.
